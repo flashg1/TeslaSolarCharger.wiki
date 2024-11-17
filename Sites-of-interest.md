@@ -2,6 +2,6 @@ pkuehnel's [TeslaSolarCharger](https://github.com/pkuehnel/TeslaSolarCharger)
 
 evcc Home Assistant [Addon](https://github.com/evcc-io/hassio-addon)
 
-evcc [source](https://github.com/evcc-io/evcc) and doc(https://docs.evcc.io/en/docs/Home)
+evcc [source](https://github.com/evcc-io/evcc) and [doc](https://docs.evcc.io/en/docs/Home)
 
 Energy Management for Home Assistant [emhass](https://github.com/davidusb-geek/emhass)
