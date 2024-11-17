@@ -5,5 +5,8 @@ Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Differen
 ### How to workaround limits with number of Tesla API calls?
 See suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
 
-## Interesting discussion from PVi1 on 3 phase charger voltage.
+### Interesting discussion from PVi1 on 3 phase charger voltage.
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
+
+### How to guarantee car has minimum charge current when there is not enough solar electricity?
+Set the minimum charge current above zero in the Blueprint config.  Do not confuse daytime/nighttime power offsets with minimum charge current setting.  Daytime/nighttime power offsets are shared among appliances in which the car charger has the lowest priority.
