@@ -8,7 +8,7 @@ Place your sensor in the template section of /config/configuration.yaml file.
 
 ### Enphase Envoy-S Metered
 ```
-    # Enphase Envoy-S Metered
+    # Enphase Envoy-S Metered configured to update HA every 10 seconds.
     - sensor:
         name: Grid Power Net
         state_class: measurement
