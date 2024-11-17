@@ -8,6 +8,8 @@ Energy Management for Home Assistant [emhass](https://github.com/davidusb-geek/e
 
 yoziru's [ESPHome Tesla BLE](https://github.com/yoziru/esphome-tesla-ble)
 
+wimaha's [TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)
+
 Charge HQ [app](https://chargehq.net/)
 
 InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
