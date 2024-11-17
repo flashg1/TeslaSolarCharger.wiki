@@ -1,8 +1,10 @@
-Please let me know the brand, model and sensor formula so that I can update the FAQ to help others.
+Please let me know the brand, model, the "Grid Power Net" sensor formula together with any special HA instructions so that I can update the FAQ to help others.
 
+## Definition for "Grid Power Net"
 Charge from excess solar adjusting Tesla car charging current according to feedback loop value "Grid Power Net".  The "Grid Power Net" sensor expresses negative power in Watts when exporting to grid, and positive power when consuming from grid.
 
-/config/configuration.yaml
+## /config/configuration.yaml
+### Enphase Envoy-S Metered
 ```
 template:
 
