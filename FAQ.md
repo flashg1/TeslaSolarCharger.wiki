@@ -15,6 +15,6 @@ Use grid electricity by setting the minimum charge current above zero in the Blu
 ### What does the home battery config do in the Blueprint?
 It currently does nothing, so please leave it set to default in the config.  It is just a placeholder for future enhancement.
 
-### Interesting sites.
+### Sites of interest.
 
 
