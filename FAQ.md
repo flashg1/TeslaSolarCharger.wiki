@@ -3,7 +3,7 @@
 Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
 ### Error: TypeError: '>' not supported between instances of 'str' and 'int'
-Trace the automation to find the variable causing the error, ie. Settings > Automations > Select your automation > Trace.  Most likely issue with your "Grid Power Net" sensor.  Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
+Trace the automation to find the variable causing the error, ie. Settings > Automations > Select your automation > Trace.  See [example](https://github.com/flashg1/TeslaSolarCharger/issues/23) on how to trace.  Most likely issue with your "Grid Power Net" sensor.  Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
 ### How to workaround limits with number of Tesla API calls?
 See suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
