@@ -8,6 +8,8 @@ Charge from excess solar adjusting Tesla car charging current according to feedb
 ## /config/configuration.yaml
 Place your "Grid Power Net" sensor in the template section of /config/configuration.yaml file.
 
+## Examples
+
 ### Enphase Envoy-S Metered
 ```
     # Enphase Envoy-S Metered configured to update HA every 10 seconds.
