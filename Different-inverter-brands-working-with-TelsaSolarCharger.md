@@ -6,7 +6,7 @@ Please see this thread for more [info](https://github.com/flashg1/TeslaSolarChar
 Charge from excess solar adjusting Tesla car charging current according to feedback loop value "Grid Power Net".  The "Grid Power Net" sensor expresses negative power in Watts when exporting to grid, and positive power when consuming from grid.
 
 ## /config/configuration.yaml
-Place your sensor in the template section of /config/configuration.yaml file.
+Place your "Grid Power Net" sensor in the template section of /config/configuration.yaml file.
 
 ### Enphase Envoy-S Metered
 ```
