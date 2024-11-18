@@ -2,6 +2,9 @@
 ### Which inverter brands are you using with TelsaSolarCharger?
 Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
+### Error: TypeError: '>' not supported between instances of 'str' and 'int'
+Trace the automation to find the variable causing the error, ie. Settings > Automations > Select your automation > Trace.  Most likely issue with your "Grid Power Net" sensor.  Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
+
 ### How to workaround limits with number of Tesla API calls?
 See suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
 See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.
