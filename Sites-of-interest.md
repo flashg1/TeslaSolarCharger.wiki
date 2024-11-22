@@ -14,5 +14,5 @@ Charge HQ [app](https://chargehq.net/)
 
 InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
 
-Collin's [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer)
+jmcollin78's [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer)
 
