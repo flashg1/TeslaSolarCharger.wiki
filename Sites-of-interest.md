@@ -16,3 +16,6 @@ InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/
 
 jmcollin78's [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer)
 
+sftman18's (PVCharge)[https://github.com/sftman18/PVCharge]
+
+
