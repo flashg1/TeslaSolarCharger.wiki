@@ -10,6 +10,8 @@ yoziru's [ESPHome Tesla BLE](https://github.com/yoziru/esphome-tesla-ble)
 
 wimaha's [TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)
 
+[tesla-local-control/tesla_ble_mqtt_docker](https://github.com/tesla-local-control/tesla_ble_mqtt_docker)
+
 Charge HQ [app](https://chargehq.net/)
 
 InventoCasa's Home Assistant [PV Excess Control](https://github.com/InventoCasa/ha-advanced-blueprints)
