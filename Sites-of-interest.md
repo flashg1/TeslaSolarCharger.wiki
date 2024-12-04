@@ -11,6 +11,7 @@ yoziru's [ESPHome Tesla BLE](https://github.com/yoziru/esphome-tesla-ble)
 wimaha's [TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)
 
 [tesla-local-control/tesla_ble_mqtt_docker](https://github.com/tesla-local-control/tesla_ble_mqtt_docker)
+Installation [steps](https://forum.hacf.fr/t/envoyer-des-commandes-a-sa-tesla-via-mqtt-ble/43348)
 
 Charge HQ [app](https://chargehq.net/)
 
