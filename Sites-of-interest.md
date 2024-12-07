@@ -21,4 +21,5 @@ jmcollin78's [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer)
 
 sftman18's [PVCharge](https://github.com/sftman18/PVCharge)
 
+vk2him's HA [addon](https://github.com/vk2him/Enphase-Envoy-mqtt-json) to increase Enphase update frequency
 
