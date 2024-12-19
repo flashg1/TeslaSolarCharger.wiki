@@ -23,3 +23,5 @@ sftman18's [PVCharge](https://github.com/sftman18/PVCharge)
 
 vk2him's HA [addon](https://github.com/vk2him/Enphase-Envoy-mqtt-json) to increase Enphase update frequency
 
+briancmpbll's [home_assistant_custom_envoy](https://github.com/briancmpbll/home_assistant_custom_envoy)
+
