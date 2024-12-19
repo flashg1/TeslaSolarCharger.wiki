@@ -16,7 +16,7 @@ See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
 Use grid electricity by setting the minimum charge current above zero in the Blueprint config.  Do not confuse daytime/nighttime power offsets with minimum charge current setting.  Daytime/nighttime power offsets are shared among appliances of which the car charger has the lowest priority.
 
 ### How to change Enphase update frequency?
-See [this](https://www.home-assistant.io/common-tasks/general/#defining-a-custom-polling-interval).
+See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-updates).
 
 ### What does the home battery config do in the Blueprint?
 It currently does nothing, so please leave it set to default in the config.  It is just a placeholder for future enhancement.
