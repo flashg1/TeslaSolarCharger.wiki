@@ -2,6 +2,10 @@
 ### Which inverter brands are you using with TelsaSolarCharger?
 Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
+### How to set up home location in HA?
+Home location must be defined in HA in order for HA to detect Tesla is at home.
+Settings > Areas, labels & zones > Zones
+
 ### Error: TypeError: '>' not supported between instances of 'str' and 'int'
 Trace the automation to find the variable causing the error, ie. Settings > Automations > Select your automation > Trace.  See [example](https://github.com/flashg1/TeslaSolarCharger/issues/23) on how to trace.  Most likely issue with your "Grid Power Net" sensor.  Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
