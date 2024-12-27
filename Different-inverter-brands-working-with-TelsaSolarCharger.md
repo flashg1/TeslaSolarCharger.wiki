@@ -32,3 +32,5 @@ I have a digital power meter and I can view the export/import via my P1 meter.  
 
 ### Simelezer +
 
+### SolarEdge Genesis Inverter
+I'm using a Solar Inverter SolarEdge Genesis Inverter 10kW 1 Phase (SE10000H-AUL00BEU4) inverter, with this HACS addon in Home Assistant to talk to it locally via ModBus - https://github.com/WillCodeForCats/solaredge-modbus-multi seems to work pretty well.
