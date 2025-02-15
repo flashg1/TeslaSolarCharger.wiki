@@ -17,4 +17,4 @@ Number or template sensor: MyEV power offset
 Toggle: MyEV stop charging
 ```
 
-Please also enable "Use Tesla API" in the Blueprint.
+Please also toggle on "Use Tesla API" in the Blueprint.
