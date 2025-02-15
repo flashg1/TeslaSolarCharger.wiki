@@ -1,6 +1,6 @@
 The same charging logic is used for both TeslaSolarCharger and evSolarCharger, except that evSolarCharger can support OCPP entities.  OCPP support is in beta testing.
 
-To migrate from TeslaSolarCharger to evSolarCharger, you can reuse existing helpers, but need to create 2 new helpers, eg.
+To migrate from [TeslaSolarCharger](https://github.com/flashg1/TeslaSolarCharger) to [evSolarCharger](https://github.com/flashg1/evSolarCharger), you can reuse existing helpers, but need to create 2 new helpers, eg.
 
 ```
 Settings > Devices & Services > Helpers > Create Helper >
