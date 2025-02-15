@@ -1,6 +1,8 @@
-The same charging logic is used for both TeslaSolarCharger and evSolarCharger, except that evSolarCharger can support OCPP entities.  OCPP support is in beta testing.
+Support for [TeslaSolarCharger](https://github.com/flashg1/TeslaSolarCharger) is ending.  The same functionality and more is in a new project [evSolarCharger](https://github.com/flashg1/evSolarCharger).  New functionality will only be added to evSolarCharger in the future.
 
-To migrate from [TeslaSolarCharger](https://github.com/flashg1/TeslaSolarCharger) to evSolarCharger,
+Currently, the same charging logic is used for both TeslaSolarCharger and evSolarCharger, except that evSolarCharger can support OCPP entities.  OCPP support is in beta testing.
+
+To migrate from TeslaSolarCharger to evSolarCharger,
 
 ### 1. Install the [evSolarCharger](https://github.com/flashg1/evSolarCharger) Blueprint.
 ### 2. Reuse existing TeslaSolarCharger helpers, and create 2 new evSolarCharger helpers, eg.
