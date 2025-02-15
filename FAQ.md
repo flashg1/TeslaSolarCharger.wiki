@@ -2,6 +2,9 @@
 ### Which inverter brands are you using with TelsaSolarCharger?
 Check out this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/Different-inverter-brands-working-with-TelsaSolarCharger).
 
+###How to migrate from TeslaSolarCharger to evSolarCharger?
+Please see this [page](https://github.com/flashg1/TeslaSolarCharger/wiki/How-to-migrate-from-TeslaSolarCharger-to-evSolarCharger).
+
 ### How to set up home location in HA?
 Home location must be defined in HA in order for HA to detect Tesla is at home.
 Settings > System > General > Edit location
