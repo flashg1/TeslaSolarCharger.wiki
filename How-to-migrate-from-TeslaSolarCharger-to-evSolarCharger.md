@@ -4,7 +4,7 @@ Currently, the same charging logic is used for both TeslaSolarCharger and evSola
 
 To migrate from TeslaSolarCharger to evSolarCharger,
 
-### 1. Install the [evSolarCharger](https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#installation) Blueprint.
+### 1. [Install](https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#installation) the evSolarCharger Blueprint.
 ### 2. Reuse existing TeslaSolarCharger helpers, and create 2 new evSolarCharger helpers, eg.
 
 ```
