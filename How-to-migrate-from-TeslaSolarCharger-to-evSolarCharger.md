@@ -23,3 +23,5 @@ Toggle: MyEV stop charging
 ```
 
 ### 3. Toggle on "Use Tesla API" in the Blueprint.
+
+### 4. Turn off the old TeslaSolarCharger Blueprint.
