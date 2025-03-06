@@ -22,6 +22,6 @@ Number or template sensor: MyEV power offset
 Toggle: MyEV stop charging
 ```
 
-### 3. Toggle off "Use OCPP API" and toggle on "Use EV specific API" in the Blueprint.
+### 3. Toggle off "Use OCPP API" in the Blueprint.
 
 ### 4. Turn off the old TeslaSolarCharger Blueprint.
