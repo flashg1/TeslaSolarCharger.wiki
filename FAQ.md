@@ -28,6 +28,9 @@ See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling
 ### What does the home battery config do in the Blueprint?
 It currently does nothing, so please leave it set to default in the config.  It is just a placeholder for future enhancement.
 
+### evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API".
+Set "Wait status update" to 10 seconds if using "Tesla BLE MQTT API".
+
 ### [Sites](https://github.com/flashg1/TeslaSolarCharger/wiki/Sites-of-interest) of interest.
 
 
