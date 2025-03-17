@@ -10,7 +10,7 @@ To migrate from TeslaSolarCharger to evSolarCharger,
 ```
 Settings > Devices & Services > Helpers > Create Helper >
 
-Number: MyEV charger minimum current
+Number or template sensor: MyEV charger minimum current
 ```
 
 The following are existing helpers for TeslaSolarCharger,
