@@ -29,7 +29,7 @@ See [this](https://www.home-assistant.io/integrations/enphase_envoy#data-polling
 It currently does nothing, so please leave it set to default in the config.  It is just a placeholder for future enhancement.
 
 ### evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API".
-Set "Wait status update" to 10 seconds if using "Tesla BLE MQTT API".
+Set "Wait charging status update" to 20 seconds if using "Tesla BLE MQTT API".
 
 ### [Sites](https://github.com/flashg1/TeslaSolarCharger/wiki/Sites-of-interest) of interest.
 
