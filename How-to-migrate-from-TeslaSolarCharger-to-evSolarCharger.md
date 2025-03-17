@@ -10,7 +10,6 @@ To migrate from TeslaSolarCharger to evSolarCharger,
 ```
 Settings > Devices & Services > Helpers > Create Helper >
 
-Number: MyEV publish car charge limit
 Number: MyEV charger minimum current
 ```
 
