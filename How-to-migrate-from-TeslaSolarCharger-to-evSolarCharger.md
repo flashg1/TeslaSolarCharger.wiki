@@ -4,8 +4,8 @@ Currently, the same charging logic is used for both TeslaSolarCharger and evSola
 
 To migrate from TeslaSolarCharger to evSolarCharger,
 
-### 1. [Install](https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#installation) the evSolarCharger Blueprint.
-### 2. Reuse existing TeslaSolarCharger helpers, and create 1 new evSolarCharger helpers, eg.
+1. [Install](https://github.com/flashg1/evSolarCharger?tab=readme-ov-file#installation) the evSolarCharger Blueprint.
+2. Reuse existing TeslaSolarCharger helpers, and create 1 new evSolarCharger helpers, eg.
 
 ```
 Settings > Devices & Services > Helpers > Create Helper >
@@ -21,6 +21,6 @@ Number or template sensor: MyEV power offset
 Toggle: MyEV stop charging
 ```
 
-### 3. Select "Tesla Custom API" in the Blueprint and enter the Tesla car name (no need to enter individual entities).
+3. Select "Tesla Custom API" in the Blueprint and enter the Tesla car name (no need to enter individual entities).
 
-### 4. Turn off the old TeslaSolarCharger Blueprint.
+4. Turn off the old TeslaSolarCharger Blueprint.
