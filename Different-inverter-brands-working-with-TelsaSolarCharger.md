@@ -23,14 +23,14 @@ Place your "Grid Power Net" sensor in the template section of /config/configurat
             {{ states('sensor.envoy_[YourEnvoyId]_current_power_consumption')|int - states('sensor.envoy_[YourEnvoyId]_current_power_production')|int }}
 ```
 
-### sensor.deye_inverter_sun12k_total_grid_power_2
+## sensor.deye_inverter_sun12k_total_grid_power_2
 I have a sensor from my inverter with the correct negative and positive values in W.
 
 
-### grid sensor
+## grid sensor
 I have a digital power meter and I can view the export/import via my P1 meter.  The sensor value is seen as string instead of int.
 
-### Simelezer +
+## Simelezer +
 
-### SolarEdge Genesis Inverter
+## SolarEdge Genesis Inverter
 I'm using a Solar Inverter SolarEdge Genesis Inverter 10kW 1 Phase (SE10000H-AUL00BEU4) inverter, with this HACS addon in Home Assistant to talk to it locally via ModBus - https://github.com/WillCodeForCats/solaredge-modbus-multi seems to work pretty well.
