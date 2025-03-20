@@ -31,6 +31,9 @@ It currently does nothing, so please leave it set to default in the config.  It 
 ### evSolarCharger exits with charger not ready when using "Tesla BLE MQTT API".
 Set "Wait charging status update" to 20 seconds if using "Tesla BLE MQTT API".
 
+### evSolarCharger automation triggers
+See [this](https://github.com/flashg1/TeslaSolarCharger/wiki/evSolarCharger-automation-triggers)
+
 ### How to create a button in HA to start the automation?
 See [this](https://github.com/flashg1/TeslaSolarCharger/wiki/How-to-create-a-button-in-HA-to-start-the-automation%3F).
 
