@@ -14,7 +14,7 @@ Trace the automation to find the variable causing the error, ie. Settings > Auto
 
 ## How to workaround limits with number of Tesla API calls?
 See suggestion from this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/22#issuecomment-2475996057).
-See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [evSolarCharger](https://github.com/flashg1/evSolarCharger) and select "Tesla BLE MQTT API".
+See [note](https://github.com/pkuehnel/TeslaSolarCharger#install-and-setup-ble-api) from pkuehnel on Bluetooth device placement.  Try [evSolarCharger](https://github.com/flashg1/evSolarCharger), select "Tesla BLE MQTT API" and set "Wait status update" to 25 seconds.
 
 ## Interesting discussion from PVi1 on 3 phase charger voltage.
 See this [thread](https://github.com/flashg1/TeslaSolarCharger/issues/18).
